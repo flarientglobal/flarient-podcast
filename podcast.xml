@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-11-21.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-04.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -1817,6 +1817,43 @@ On the space weather front, our Sun is in an exceptionally tranquil regime. We b
 We also dive deep into recent articles published on Flarient. We explore the vital importance of near-Earth space—from the Kármán line to satellite orbits—and explain why early-warning observatories at the Sun-Earth Lagrange Point 1 are critical for defending our technological infrastructure. In our fact-check segment, we dispel the common myth that asteroids emit ionising radiation, clarifying the physical differences between inert rocky remnants and high-energy solar emissions. Finally, we explore the atmospheric physics of noctilucent clouds, which form 80 kilometres up in the frigid mesosphere around meteoric dust.
 
 Explore live solar wind data, Kp tracking, and aurora maps at https://flarient.com and catch past episodes at https://flarient.com/podcast.</itunes:summary>
+     </item>
+      <item>
+       <title>Stephenson 2-18 Dwarfs the Sun and Earth&apos;s Mesospheric Glow</title>
+       <link>https://flarient.com/podcast/stephenson-2-18-dwarfs-the-sun-and-earths-mesospheric-glow</link>
+       <description>In today&apos;s deep dive for December 4, 2026, Ollie explores the dynamic cosmos and our local space weather environment. We begin by analysing the vital lessons planetary science holds for safeguarding Earth&apos;s vulnerable technological infrastructure against severe geomagnetic disturbances. We review the latest orbital launch manifest, noting a rare operational pause across commercial launch pads, before digging into real-time space weather data—where a calm Kp index near zero and a Dst of -21 nT indicate quiet conditions across our magnetosphere.
+
+Our astrophysical discovery focus turns to Stephenson 2-18, the mind-boggling red supergiant in the constellation Scutum that dwarfs our Sun with a radius over 2,150 times larger. We explore the physics of the intergalactic void, examine the electric-blue formation of noctilucent clouds sitting 80 kilometres high in the mesosphere, and discuss how tracking near-Earth asteroids protects our modern society. Finally, we debunk viral claims of an unexplained black line transiting the Moon and preview the Southern Hemisphere&apos;s prime viewing window for the International Space Station.
+
+Links referenced in this episode:
+- Planetary Science Lessons: https://flarient.com/blog/planetary-science-offers-crucial-lessons-for-earth
+- Intergalactic Space: https://flarient.com/blog/unveiling-the-mysteries-of-intergalactic-space
+- Noctilucent Clouds: https://flarient.com/blog/noctilucent-clouds-are-atmospheric-spectacles
+- Astronomy&apos;s Transformation: https://flarient.com/blog/astronomy-transformed-our-understanding-of-the-universe
+- Fact Check - Lunar Black Line: https://flarient.com/fact-checker/debunking-the-myth-of-an-unexplained-black-line-across-the-moon
+- Fact Check - Stephenson 2-18: https://flarient.com/fact-checker/stephenson-2-18-why-this-red-supergiant-dwarfs-our-sun
+- ISS Bright Pass Season: https://flarient.com/space-events/iss-season-south-2026
+- Penumbral Lunar Eclipse Watch: https://flarient.com/space-events/lunar-eclipse-2027-02-20</description>
+       <pubDate>Fri, 04 Dec 2026 15:23:05 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-04</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-04/flarient-podcast-2026-12-04.mp3" length="21012068" type="audio/mpeg"/>
+       <itunes:duration>875</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>57</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-04.jpg"/>
+       <itunes:summary>In today&apos;s deep dive for December 4, 2026, Ollie explores the dynamic cosmos and our local space weather environment. We begin by analysing the vital lessons planetary science holds for safeguarding Earth&apos;s vulnerable technological infrastructure against severe geomagnetic disturbances. We review the latest orbital launch manifest, noting a rare operational pause across commercial launch pads, before digging into real-time space weather data—where a calm Kp index near zero and a Dst of -21 nT indicate quiet conditions across our magnetosphere.
+
+Our astrophysical discovery focus turns to Stephenson 2-18, the mind-boggling red supergiant in the constellation Scutum that dwarfs our Sun with a radius over 2,150 times larger. We explore the physics of the intergalactic void, examine the electric-blue formation of noctilucent clouds sitting 80 kilometres high in the mesosphere, and discuss how tracking near-Earth asteroids protects our modern society. Finally, we debunk viral claims of an unexplained black line transiting the Moon and preview the Southern Hemisphere&apos;s prime viewing window for the International Space Station.
+
+Links referenced in this episode:
+- Planetary Science Lessons: https://flarient.com/blog/planetary-science-offers-crucial-lessons-for-earth
+- Intergalactic Space: https://flarient.com/blog/unveiling-the-mysteries-of-intergalactic-space
+- Noctilucent Clouds: https://flarient.com/blog/noctilucent-clouds-are-atmospheric-spectacles
+- Astronomy&apos;s Transformation: https://flarient.com/blog/astronomy-transformed-our-understanding-of-the-universe
+- Fact Check - Lunar Black Line: https://flarient.com/fact-checker/debunking-the-myth-of-an-unexplained-black-line-across-the-moon
+- Fact Check - Stephenson 2-18: https://flarient.com/fact-checker/stephenson-2-18-why-this-red-supergiant-dwarfs-our-sun
+- ISS Bright Pass Season: https://flarient.com/space-events/iss-season-south-2026
+- Penumbral Lunar Eclipse Watch: https://flarient.com/space-events/lunar-eclipse-2027-02-20</itunes:summary>
      </item>
   </channel>
 </rss>
