@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-04.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-05.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -1856,6 +1856,45 @@ Links referenced in this episode:
 - Fact Check - Stephenson 2-18: https://flarient.com/fact-checker/stephenson-2-18-why-this-red-supergiant-dwarfs-our-sun
 - ISS Bright Pass Season: https://flarient.com/space-events/iss-season-south-2026
 - Penumbral Lunar Eclipse Watch: https://flarient.com/space-events/lunar-eclipse-2027-02-20</itunes:summary>
+     </item>
+      <item>
+       <title>Europa Clipper Flyby, Asteroid 2026 XF1 &amp; Solar Calm</title>
+       <link>https://flarient.com/podcast/europa-clipper-flyby-asteroid-2026-xf1-solar-calm</link>
+       <description>In today&apos;s episode for Saturday, December 5th, 2026, Ollie takes you on a comprehensive tour of our dynamic solar system and the near-Earth space environment.
+
+We lead with major breaking news: NASA has officially completed a critical gravity assist flyby with the Europa Clipper spacecraft on December 3rd. We discuss how mission controllers tested key scientific instruments while utilising Earth&apos;s gravitational pull to slingshot the probe toward the Jupiter system. Simultaneously, we examine the passage of near-Earth asteroid 2026 XF1, currently tracked by NASA CNEOS, and celebrate the start of the annual Geminid meteor shower, which began on December 4th and is set to peak on December 14th with up to 150 meteors per hour.
+
+In our space weather update, we dive into live solar telemetry. Geomagnetic conditions are remarkably serene, with the planetary Kp index sitting at a calm 0.67, a 24-hour peak of only 1.67, and a Dst index of -17 nT. Solar wind speeds are clocking in at 514.6 km/s with an interplanetary magnetic field (Bz) of -0.9 nT, keeping auroral displays primarily confined to polar latitudes.
+
+Our deep dive explores the physics of noctilucent clouds—ethereal, night-shining ice sheets forming 80 kilometres up in the mesosphere on meteor smoke particles. In our fact check segment, we dismantle the persistent myth that these luminous displays pose a radiation or biological threat to Earth. We also review critical insights from Flarient&apos;s latest articles on solar particle events, power grid vulnerabilities during Solar Cycle 25, and what planetary science teaches us about safeguarding our technological civilisation.
+
+Finally, we look ahead to Mars reaching opposition on March 4th, 2027, when the Red Planet will shine at its brightest and remain visible all night.
+
+Explore interactive space weather dashboards and aurora maps at https://flarient.com
+Browse podcast episodes and show notes at https://flarient.com/podcast
+Read our analysis on noctilucent clouds: https://flarient.com/blog/finding-reliable-weather-apps-for-noctilucent-clouds and https://flarient.com/blog/noctilucent-clouds-pose-no-threat-to-life-on-earth-d8vt
+Learn about solar risks: https://flarient.com/blog/solar-particle-events-and-their-impact-on-space-technology and https://flarient.com/blog/solar-flares-and-the-vulnerability-of-our-global-power-grid</description>
+       <pubDate>Sat, 05 Dec 2026 17:56:28 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-05</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-05/flarient-podcast-2026-12-05.mp3" length="20361925" type="audio/mpeg"/>
+       <itunes:duration>848</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>58</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-05.jpg"/>
+       <itunes:summary>In today&apos;s episode for Saturday, December 5th, 2026, Ollie takes you on a comprehensive tour of our dynamic solar system and the near-Earth space environment.
+
+We lead with major breaking news: NASA has officially completed a critical gravity assist flyby with the Europa Clipper spacecraft on December 3rd. We discuss how mission controllers tested key scientific instruments while utilising Earth&apos;s gravitational pull to slingshot the probe toward the Jupiter system. Simultaneously, we examine the passage of near-Earth asteroid 2026 XF1, currently tracked by NASA CNEOS, and celebrate the start of the annual Geminid meteor shower, which began on December 4th and is set to peak on December 14th with up to 150 meteors per hour.
+
+In our space weather update, we dive into live solar telemetry. Geomagnetic conditions are remarkably serene, with the planetary Kp index sitting at a calm 0.67, a 24-hour peak of only 1.67, and a Dst index of -17 nT. Solar wind speeds are clocking in at 514.6 km/s with an interplanetary magnetic field (Bz) of -0.9 nT, keeping auroral displays primarily confined to polar latitudes.
+
+Our deep dive explores the physics of noctilucent clouds—ethereal, night-shining ice sheets forming 80 kilometres up in the mesosphere on meteor smoke particles. In our fact check segment, we dismantle the persistent myth that these luminous displays pose a radiation or biological threat to Earth. We also review critical insights from Flarient&apos;s latest articles on solar particle events, power grid vulnerabilities during Solar Cycle 25, and what planetary science teaches us about safeguarding our technological civilisation.
+
+Finally, we look ahead to Mars reaching opposition on March 4th, 2027, when the Red Planet will shine at its brightest and remain visible all night.
+
+Explore interactive space weather dashboards and aurora maps at https://flarient.com
+Browse podcast episodes and show notes at https://flarient.com/podcast
+Read our analysis on noctilucent clouds: https://flarient.com/blog/finding-reliable-weather-apps-for-noctilucent-clouds and https://flarient.com/blog/noctilucent-clouds-pose-no-threat-to-life-on-earth-d8vt
+Learn about solar risks: https://flarient.com/blog/solar-particle-events-and-their-impact-on-space-technology and https://flarient.com/blog/solar-flares-and-the-vulnerability-of-our-global-power-grid</itunes:summary>
      </item>
   </channel>
 </rss>
