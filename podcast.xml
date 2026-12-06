@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-05.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-06.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -1896,6 +1896,39 @@ Explore interactive space weather dashboards and aurora maps at https://flarient
 Browse podcast episodes and show notes at https://flarient.com/podcast
 Read our analysis on noctilucent clouds: https://flarient.com/blog/finding-reliable-weather-apps-for-noctilucent-clouds and https://flarient.com/blog/noctilucent-clouds-pose-no-threat-to-life-on-earth-d8vt
 Learn about solar risks: https://flarient.com/blog/solar-particle-events-and-their-impact-on-space-technology and https://flarient.com/blog/solar-flares-and-the-vulnerability-of-our-global-power-grid</itunes:summary>
+     </item>
+      <item>
+       <title>[WEEKLY] Europa Clipper Earth Slingshot &amp; Solar Calm Review</title>
+       <link>https://flarient.com/podcast/europa-clipper-earth-slingshot-solar-calm-review</link>
+       <description>Welcome to the Sunday weekly roundup edition of the Daily Space Podcast by Flarient with your host, Ollie. In this comprehensive review for December 6, 2026, we examine the major space milestones and solar weather dynamics that shaped our week.
+
+Our headline story focuses on NASA&apos;s Europa Clipper spacecraft, which successfully executed a critical Earth gravity assist on December 3, 2026. Passing just over two thousand miles above our planet, the probe harnessed Earth&apos;s orbital momentum to slingshot on its voyage toward the Jovian system, aiming for arrival in 2030. We examine the exact orbital mechanics behind this high-stakes manoeuvre and why gravitational assists remain the bedrock of deep-space exploration.
+
+Simultaneously, we track the close passage of near-Earth asteroid 2026 XF1 and explore what orbital highway congestion really looks like today. With thousands of operational satellites alongside legacy debris, we discuss the vital role of conjunction assessments conducted by tracking networks like the United States Space Command. Discover how operators use conjunction data messages to execute collision avoidance manoeuvres and prevent the catastrophic cascade of Kessler syndrome.
+
+On the space weather front, the Sun has treated us to a period of remarkable calm. We break down the current live data: a subdued planetary Kp index hovering between 0 and 0.33, modest solar wind velocities near 398 kilometres per second, and low plasma densities that leave Earth&apos;s magnetosphere under minimal pressure. We reflect on how this contrast compares to past extreme events, such as the G3 strong geomagnetic storm recorded on October 10, 2026.
+
+Finally, we delve into the physics of high-frequency radio blackouts caused by solar flare ionisation in the ionospheric D-layer, and look ahead to the Geminids meteor shower peaking on December 14 with up to 150 meteors per hour. 
+
+For real-time dashboards and aurora tracking, visit https://flarient.com and explore our full archive at https://flarient.com/podcast.</description>
+       <pubDate>Sun, 06 Dec 2026 15:57:43 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-06</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-06/flarient-podcast-2026-12-06.mp3" length="25236999" type="audio/mpeg"/>
+       <itunes:duration>1051</itunes:duration>
+       <itunes:episodeType>weekly</itunes:episodeType>
+       <itunes:episode>59</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-06.jpg"/>
+       <itunes:summary>Welcome to the Sunday weekly roundup edition of the Daily Space Podcast by Flarient with your host, Ollie. In this comprehensive review for December 6, 2026, we examine the major space milestones and solar weather dynamics that shaped our week.
+
+Our headline story focuses on NASA&apos;s Europa Clipper spacecraft, which successfully executed a critical Earth gravity assist on December 3, 2026. Passing just over two thousand miles above our planet, the probe harnessed Earth&apos;s orbital momentum to slingshot on its voyage toward the Jovian system, aiming for arrival in 2030. We examine the exact orbital mechanics behind this high-stakes manoeuvre and why gravitational assists remain the bedrock of deep-space exploration.
+
+Simultaneously, we track the close passage of near-Earth asteroid 2026 XF1 and explore what orbital highway congestion really looks like today. With thousands of operational satellites alongside legacy debris, we discuss the vital role of conjunction assessments conducted by tracking networks like the United States Space Command. Discover how operators use conjunction data messages to execute collision avoidance manoeuvres and prevent the catastrophic cascade of Kessler syndrome.
+
+On the space weather front, the Sun has treated us to a period of remarkable calm. We break down the current live data: a subdued planetary Kp index hovering between 0 and 0.33, modest solar wind velocities near 398 kilometres per second, and low plasma densities that leave Earth&apos;s magnetosphere under minimal pressure. We reflect on how this contrast compares to past extreme events, such as the G3 strong geomagnetic storm recorded on October 10, 2026.
+
+Finally, we delve into the physics of high-frequency radio blackouts caused by solar flare ionisation in the ionospheric D-layer, and look ahead to the Geminids meteor shower peaking on December 14 with up to 150 meteors per hour. 
+
+For real-time dashboards and aurora tracking, visit https://flarient.com and explore our full archive at https://flarient.com/podcast.</itunes:summary>
      </item>
   </channel>
 </rss>
