@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-06.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-07.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -1931,6 +1931,45 @@ On the space weather front, the Sun has treated us to a period of remarkable cal
 Finally, we delve into the physics of high-frequency radio blackouts caused by solar flare ionisation in the ionospheric D-layer, and look ahead to the Geminids meteor shower peaking on December 14 with up to 150 meteors per hour. 
 
 For real-time dashboards and aurora tracking, visit https://flarient.com and explore our full archive at https://flarient.com/podcast.</itunes:summary>
+     </item>
+      <item>
+       <title>23 Hidden Black Holes Found &amp; Geminids Peak Tonight</title>
+       <link>https://flarient.com/podcast/23-hidden-black-holes-found-geminids-peak-tonight</link>
+       <description>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient for Monday, December 7, 2026. In this comprehensive space weather and astronomy briefing, host Ollie breaks down the most significant developments across our solar system and the wider galaxy.
+
+Today&apos;s headline discovery centres on new data from the Gaia mission, which has revealed twenty-three previously hidden black holes scattered throughout the Milky Way. We explore how these silent, massive stellar remnants alter our understanding of galactic mergers, stellar evolution, and mass distribution in our cosmic backyard. Closer to home, we gear up for the peak of the spectacular Geminid meteor shower. Unlike most meteor displays that stem from icy cometary debris, the Geminids originate from the rocky near-Earth asteroid 3200 Phaethon. Ollie explains how Earth&apos;s high-speed collision with this dense orbital debris stream creates up to 150 meteors per hour radiating from the constellation Gemini.
+
+In our space weather analysis, we examine live telemetry from NOAA and SWPC, exploring why today&apos;s elevated solar wind speed of 588 km/s is producing only quiet-to-unsettled conditions (Kp hovering between 0 and 2.67, with a Dst of -17 nT). We unpack the critical roles of plasma density and interplanetary magnetic field orientation (Bz) in driving geomagnetic storms. 
+
+We also dive deep into five recent articles published on flarient.com:
+- Predicting Coronal Mass Ejection Arrival Times at Earth: https://flarient.com/blog/predicting-coronal-mass-ejection-arrival-times-at-earth
+- The Vast Majority of Asteroids Reside in the Main Belt: https://flarient.com/blog/the-vast-majority-of-asteroids-reside-in-the-main-belt
+- Solar Particle Events and the Risks to Modern Infrastructure: https://flarient.com/blog/solar-particle-events-and-the-risks-to-modern-infrastructure
+- The Science and Formation of Noctilucent Clouds: https://flarient.com/blog/the-science-and-formation-of-noctilucent-clouds
+- Planetary Science Reveals Earth&apos;s Fragile Position: https://flarient.com/blog/planetary-science-reveals-earths-fragile-position
+
+Finally, we tackle essential fact checks on space weather and orbital mechanics, followed by an operational space weather outlook for satellite operators and communications specialists.</description>
+       <pubDate>Mon, 07 Dec 2026 20:11:47 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-07</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-07/flarient-podcast-2026-12-07.mp3" length="28556641" type="audio/mpeg"/>
+       <itunes:duration>1189</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>60</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-07.jpg"/>
+       <itunes:summary>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient for Monday, December 7, 2026. In this comprehensive space weather and astronomy briefing, host Ollie breaks down the most significant developments across our solar system and the wider galaxy.
+
+Today&apos;s headline discovery centres on new data from the Gaia mission, which has revealed twenty-three previously hidden black holes scattered throughout the Milky Way. We explore how these silent, massive stellar remnants alter our understanding of galactic mergers, stellar evolution, and mass distribution in our cosmic backyard. Closer to home, we gear up for the peak of the spectacular Geminid meteor shower. Unlike most meteor displays that stem from icy cometary debris, the Geminids originate from the rocky near-Earth asteroid 3200 Phaethon. Ollie explains how Earth&apos;s high-speed collision with this dense orbital debris stream creates up to 150 meteors per hour radiating from the constellation Gemini.
+
+In our space weather analysis, we examine live telemetry from NOAA and SWPC, exploring why today&apos;s elevated solar wind speed of 588 km/s is producing only quiet-to-unsettled conditions (Kp hovering between 0 and 2.67, with a Dst of -17 nT). We unpack the critical roles of plasma density and interplanetary magnetic field orientation (Bz) in driving geomagnetic storms. 
+
+We also dive deep into five recent articles published on flarient.com:
+- Predicting Coronal Mass Ejection Arrival Times at Earth: https://flarient.com/blog/predicting-coronal-mass-ejection-arrival-times-at-earth
+- The Vast Majority of Asteroids Reside in the Main Belt: https://flarient.com/blog/the-vast-majority-of-asteroids-reside-in-the-main-belt
+- Solar Particle Events and the Risks to Modern Infrastructure: https://flarient.com/blog/solar-particle-events-and-the-risks-to-modern-infrastructure
+- The Science and Formation of Noctilucent Clouds: https://flarient.com/blog/the-science-and-formation-of-noctilucent-clouds
+- Planetary Science Reveals Earth&apos;s Fragile Position: https://flarient.com/blog/planetary-science-reveals-earths-fragile-position
+
+Finally, we tackle essential fact checks on space weather and orbital mechanics, followed by an operational space weather outlook for satellite operators and communications specialists.</itunes:summary>
      </item>
   </channel>
 </rss>
