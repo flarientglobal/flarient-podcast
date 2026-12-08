@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-07.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-08.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -1972,6 +1972,35 @@ We also dive deep into five recent articles published on flarient.com:
 - Planetary Science Reveals Earth&apos;s Fragile Position: https://flarient.com/blog/planetary-science-reveals-earths-fragile-position
 
 Finally, we tackle essential fact checks on space weather and orbital mechanics, followed by an operational space weather outlook for satellite operators and communications specialists.</itunes:summary>
+     </item>
+      <item>
+       <title>Roman Telescope Images Revealed and Geminid Skies Clear</title>
+       <link>https://flarient.com/podcast/roman-telescope-images-revealed-and-geminid-skies-clear</link>
+       <description>Welcome to the Daily Space Podcast by Flarient for Tuesday, December 8, 2026. In today&apos;s episode, host Ollie breaks down a major day in observational astronomy and space weather science.
+
+First, we lead with the headline unveiling of the first panoramic cosmic images from NASA&apos;s Nancy Grace Roman Space Telescope, presented at the recent American Geophysical Union (AGU) meeting. These panoramic observations mark a milestone in our understanding of dark matter, cosmic structure, and exoplanetary architectures. We also preview the annual Geminid meteor shower originating from asteroid 3200 Phaethon, which is on track to peak on December 14 with rates reaching up to 150 meteors per hour across clear, moonlit-free winter skies.
+
+In our space weather update, we analyze live data directly from NOAA&apos;s Space Weather Prediction Center. With geomagnetic conditions sitting at a quiet Kp 0 and our Bz component resting positively at 0.6 nT, Earth&apos;s magnetosphere remains exceptionally stable despite a moderate 508 km/s solar wind stream driven by a coronal hole. This creates ideal, interference-free conditions for stargazers and satellite operators alike.
+
+We also dive deep into our featured articles and astronomical topics: examining the real physical threats of near-Earth asteroids versus cinematic fiction, tracing why asteroids are formally catalogued as minor planets, breaking down magnetic reconnection behind explosive X-class solar flares, and revisiting the geological legacy of the Chicxulub impact 66 million years ago. Finally, we look ahead to future celestial events, including the upcoming February 2027 annular solar eclipse.
+
+For real-time space weather dashboards, live solar wind updates, and aurora alerts, visit https://flarient.com and explore the show notes at https://flarient.com/podcast.</description>
+       <pubDate>Tue, 08 Dec 2026 19:09:35 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-08</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-08/flarient-podcast-2026-12-08.mp3" length="20383871" type="audio/mpeg"/>
+       <itunes:duration>849</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>61</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-08.jpg"/>
+       <itunes:summary>Welcome to the Daily Space Podcast by Flarient for Tuesday, December 8, 2026. In today&apos;s episode, host Ollie breaks down a major day in observational astronomy and space weather science.
+
+First, we lead with the headline unveiling of the first panoramic cosmic images from NASA&apos;s Nancy Grace Roman Space Telescope, presented at the recent American Geophysical Union (AGU) meeting. These panoramic observations mark a milestone in our understanding of dark matter, cosmic structure, and exoplanetary architectures. We also preview the annual Geminid meteor shower originating from asteroid 3200 Phaethon, which is on track to peak on December 14 with rates reaching up to 150 meteors per hour across clear, moonlit-free winter skies.
+
+In our space weather update, we analyze live data directly from NOAA&apos;s Space Weather Prediction Center. With geomagnetic conditions sitting at a quiet Kp 0 and our Bz component resting positively at 0.6 nT, Earth&apos;s magnetosphere remains exceptionally stable despite a moderate 508 km/s solar wind stream driven by a coronal hole. This creates ideal, interference-free conditions for stargazers and satellite operators alike.
+
+We also dive deep into our featured articles and astronomical topics: examining the real physical threats of near-Earth asteroids versus cinematic fiction, tracing why asteroids are formally catalogued as minor planets, breaking down magnetic reconnection behind explosive X-class solar flares, and revisiting the geological legacy of the Chicxulub impact 66 million years ago. Finally, we look ahead to future celestial events, including the upcoming February 2027 annular solar eclipse.
+
+For real-time space weather dashboards, live solar wind updates, and aurora alerts, visit https://flarient.com and explore the show notes at https://flarient.com/podcast.</itunes:summary>
      </item>
   </channel>
 </rss>
