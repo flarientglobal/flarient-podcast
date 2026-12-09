@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-08.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-09.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2003,6 +2003,31 @@ In our space weather update, we analyze live data directly from NOAA&apos;s Spac
 We also dive deep into our featured articles and astronomical topics: examining the real physical threats of near-Earth asteroids versus cinematic fiction, tracing why asteroids are formally catalogued as minor planets, breaking down magnetic reconnection behind explosive X-class solar flares, and revisiting the geological legacy of the Chicxulub impact 66 million years ago. Finally, we look ahead to future celestial events, including the upcoming February 2027 annular solar eclipse.
 
 For real-time space weather dashboards, live solar wind updates, and aurora alerts, visit https://flarient.com and explore the show notes at https://flarient.com/podcast.</itunes:summary>
+     </item>
+      <item>
+       <title>Roman Telescope Opens Eyes as Geminid Meteors Peak</title>
+       <link>https://flarient.com/podcast/roman-telescope-opens-eyes-as-geminid-meteors-peak</link>
+       <description>In today&apos;s episode of the Daily Space Podcast by Flarient for Wednesday, 9 December 2026, host Ollie breaks down the monumental unveiling of inaugural deep space captures from NASA&apos;s Nancy Grace Roman Space Telescope. We explore the extraordinary panoramic views of the Milky Way core, the Orion and Carina nebulas, and the Large Magellanic Cloud, discussing how this observatory will revolutionise our mapping of the cosmos.
+
+We also look up to celebrate the peak of the Geminids meteor shower, which runs through 20 December. Unlike most cometary showers, the Geminids stem from the rocky near-Earth asteroid 3200 Phaethon, producing up to 150 meteors per hour under dark skies. Alongside this, we monitor the close flyby of asteroid 2026 XZ2 and review our calm local space weather conditions, featuring a Kp index sitting near zero to one, solar wind speeds around 464 km/s, and a quiet magnetosphere with minimal aurora risk.
+
+In our deep-dive analysis, we break down four critical topics from the Flarient blog network: the escalating threat of space debris and the Kessler Syndrome in Low Earth Orbit; the physics of coronal holes and their 27-day recurring high-speed solar wind streams; the eerie beauty of noctilucent clouds freezing at 80 kilometres in the summer mesosphere; and the evolving science of asteroid mineralogy, challenging the rigid line between icy comets and rocky asteroids. We round out the show with essential fact-checks on asteroid composition and meteor origins.
+
+Explore live solar telemetry, geomagnetic indices, and aurora forecasts at https://flarient.com and find full show archives at https://flarient.com/podcast.</description>
+       <pubDate>Wed, 09 Dec 2026 21:41:25 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-09</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-09/flarient-podcast-2026-12-09.mp3" length="23924816" type="audio/mpeg"/>
+       <itunes:duration>996</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>62</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-09.jpg"/>
+       <itunes:summary>In today&apos;s episode of the Daily Space Podcast by Flarient for Wednesday, 9 December 2026, host Ollie breaks down the monumental unveiling of inaugural deep space captures from NASA&apos;s Nancy Grace Roman Space Telescope. We explore the extraordinary panoramic views of the Milky Way core, the Orion and Carina nebulas, and the Large Magellanic Cloud, discussing how this observatory will revolutionise our mapping of the cosmos.
+
+We also look up to celebrate the peak of the Geminids meteor shower, which runs through 20 December. Unlike most cometary showers, the Geminids stem from the rocky near-Earth asteroid 3200 Phaethon, producing up to 150 meteors per hour under dark skies. Alongside this, we monitor the close flyby of asteroid 2026 XZ2 and review our calm local space weather conditions, featuring a Kp index sitting near zero to one, solar wind speeds around 464 km/s, and a quiet magnetosphere with minimal aurora risk.
+
+In our deep-dive analysis, we break down four critical topics from the Flarient blog network: the escalating threat of space debris and the Kessler Syndrome in Low Earth Orbit; the physics of coronal holes and their 27-day recurring high-speed solar wind streams; the eerie beauty of noctilucent clouds freezing at 80 kilometres in the summer mesosphere; and the evolving science of asteroid mineralogy, challenging the rigid line between icy comets and rocky asteroids. We round out the show with essential fact-checks on asteroid composition and meteor origins.
+
+Explore live solar telemetry, geomagnetic indices, and aurora forecasts at https://flarient.com and find full show archives at https://flarient.com/podcast.</itunes:summary>
      </item>
   </channel>
 </rss>
