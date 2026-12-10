@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-09.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-10.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2030,6 +2030,39 @@ We also look up to celebrate the peak of the Geminids meteor shower, which runs 
 In our deep-dive analysis, we break down four critical topics from the Flarient blog network: the escalating threat of space debris and the Kessler Syndrome in Low Earth Orbit; the physics of coronal holes and their 27-day recurring high-speed solar wind streams; the eerie beauty of noctilucent clouds freezing at 80 kilometres in the summer mesosphere; and the evolving science of asteroid mineralogy, challenging the rigid line between icy comets and rocky asteroids. We round out the show with essential fact-checks on asteroid composition and meteor origins.
 
 Explore live solar telemetry, geomagnetic indices, and aurora forecasts at https://flarient.com and find full show archives at https://flarient.com/podcast.</itunes:summary>
+     </item>
+      <item>
+       <title>Roman Telescope Reveals First Light &amp; Asteroid 2026 XL2</title>
+       <link>https://flarient.com/podcast/roman-telescope-reveals-first-light-asteroid-2026-xl2</link>
+       <description>In today&apos;s packed daily episode for December 10, 2026, Ollie explores a stunning dual cosmic event: NASA&apos;s release of the inaugural first light images from the Nancy Grace Roman Space Telescope and the close Earth approach of asteroid 2026 XL2 during the Geminids meteor shower peak.
+
+We break down NASA&apos;s initial Roman telescope observations spanning the crowded galactic centre, the Orion Nebula, and the Carina Nebula, alongside a successful demonstration of its high-contrast coronagraph instrument blocking harsh starlight to reveal exoplanet environments. Closer to home, we track asteroid 2026 XL2 during its orbital flyby and prepare for the Geminids meteor shower, active through December 20, with zenithal hourly rates reaching 150 meteors per hour as Earth crosses debris from asteroid 3200 Phaethon.
+
+In our live space weather report, we analyse our extraordinarily quiet magnetosphere, featuring a Kp index hovering around 0.67 to 1.67, solar wind speeds around 399.5 km/s, and a neutral magnetic field Bz component of 0.5 nT. We also examine articles from Flarient on how modern astronomy reshaped our worldview, the vulnerability of modern power grids and GNSS systems to solar flares and geomagnetic storms, the interstellar medium sampled beyond the heliopause by the Voyager probes, and how to verify real-time space weather data against online speculation.
+
+Read more at:
+• Astronomy Has Reshaped Our Perspective: https://flarient.com/blog/astronomy-has-reshaped-our-perspective-on-the-universe
+• The Tangible Impact of Solar Flares: https://flarient.com/blog/the-tangible-impact-of-solar-flares-on-earth-technology
+• Beyond the Sun: Exploring Deep Space: https://flarient.com/blog/beyond-the-sun-exploring-the-realms-of-deep-space
+• Accessing Reliable Real-Time Data: https://flarient.com/blog/accessing-reliable-real-time-space-weather-data-htkd</description>
+       <pubDate>Thu, 10 Dec 2026 23:34:07 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-10</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-10/flarient-podcast-2026-12-10.mp3" length="30997318" type="audio/mpeg"/>
+       <itunes:duration>1291</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>63</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-10.jpg"/>
+       <itunes:summary>In today&apos;s packed daily episode for December 10, 2026, Ollie explores a stunning dual cosmic event: NASA&apos;s release of the inaugural first light images from the Nancy Grace Roman Space Telescope and the close Earth approach of asteroid 2026 XL2 during the Geminids meteor shower peak.
+
+We break down NASA&apos;s initial Roman telescope observations spanning the crowded galactic centre, the Orion Nebula, and the Carina Nebula, alongside a successful demonstration of its high-contrast coronagraph instrument blocking harsh starlight to reveal exoplanet environments. Closer to home, we track asteroid 2026 XL2 during its orbital flyby and prepare for the Geminids meteor shower, active through December 20, with zenithal hourly rates reaching 150 meteors per hour as Earth crosses debris from asteroid 3200 Phaethon.
+
+In our live space weather report, we analyse our extraordinarily quiet magnetosphere, featuring a Kp index hovering around 0.67 to 1.67, solar wind speeds around 399.5 km/s, and a neutral magnetic field Bz component of 0.5 nT. We also examine articles from Flarient on how modern astronomy reshaped our worldview, the vulnerability of modern power grids and GNSS systems to solar flares and geomagnetic storms, the interstellar medium sampled beyond the heliopause by the Voyager probes, and how to verify real-time space weather data against online speculation.
+
+Read more at:
+• Astronomy Has Reshaped Our Perspective: https://flarient.com/blog/astronomy-has-reshaped-our-perspective-on-the-universe
+• The Tangible Impact of Solar Flares: https://flarient.com/blog/the-tangible-impact-of-solar-flares-on-earth-technology
+• Beyond the Sun: Exploring Deep Space: https://flarient.com/blog/beyond-the-sun-exploring-the-realms-of-deep-space
+• Accessing Reliable Real-Time Data: https://flarient.com/blog/accessing-reliable-real-time-space-weather-data-htkd</itunes:summary>
      </item>
   </channel>
 </rss>
