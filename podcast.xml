@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-10.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-11.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2064,6 +2064,47 @@ Read more at:
 • The Tangible Impact of Solar Flares: https://flarient.com/blog/the-tangible-impact-of-solar-flares-on-earth-technology
 • Beyond the Sun: Exploring Deep Space: https://flarient.com/blog/beyond-the-sun-exploring-the-realms-of-deep-space
 • Accessing Reliable Real-Time Data: https://flarient.com/blog/accessing-reliable-real-time-space-weather-data-htkd</itunes:summary>
+     </item>
+      <item>
+       <title>Roman Telescope&apos;s 10-Gigapixel View and Asteroid Flyby</title>
+       <link>https://flarient.com/podcast/roman-telescopes-10-gigapixel-view-and-asteroid-flyby</link>
+       <description>In today&apos;s comprehensive broadcast for Friday, December 11, 2026, Ollie takes you across the cosmos, blending monumental deep-space astronomical revelations with local orbital mechanics and solar physics.
+
+First, we lead with the headline discovery: NASA has officially unveiled the initial high-resolution imaging from the Nancy Grace Roman Space Telescope. We break down the staggering ten-gigapixel mosaic capturing the bustling core of our Milky Way galaxy, revealing over three hundred million individual stars through dense galactic dust, alongside brand-new views of the Orion Nebula and distant galaxy clusters. We explore what this wide-field infrared capability means for future investigations into dark energy, cosmic expansion, and exoplanetary censuses.
+
+Closer to home, we track today&apos;s close planetary encounter with near-Earth asteroid 2026 XT4. Flying past Earth in tandem with the peak of the annual Geminids meteor shower—sourced from the peculiar rocky asteroid 3200 Phaethon—this dual event offers astronomers and stargazers an extraordinary window to observe near-Earth objects. We discuss what makes the Geminids so uniquely reliable, delivering rates of up to 150 meteors per hour under pristine conditions.
+
+Our space weather report examines an exceptionally tranquil magnetospheric environment. With the planetary Kp index hovering between 1 and 2.67, solar wind speeds coasting at 391.9 km/s, and a steady Dst index of -38 nT, geomagnetic disturbances remain negligible. We discuss why this quiet ionosphere is fantastic news for satellite operators and meteor chasers alike, preserving the deep-sky contrast needed for nighttime viewing.
+
+Later in the show, we tackle a viral claim circulating online suggesting advanced prehistoric humans escaped an ancient cataclysm twelve thousand years ago in spaceships and continue to visit Earth. Ollie analyses the evidence base, referencing official historical assessments from NASA&apos;s UAP Independent Study Team and the Department of Defense&apos;s All-domain Anomaly Resolution Office (AARO), explaining why the claim earns an official verdict of unverifiable.
+
+Finally, we preview upcoming planetary alignments, spotlighting Jupiter&apos;s approaching opposition in early 2027, and deliver the 72-hour solar forecast.
+
+Explore interactive dashboards and live tracking at https://flarient.com
+Read the fact-check review: https://flarient.com/fact-checker/ancient-human-spaceflight-claims-remain-unsubstantiated-by-official-data
+View upcoming celestial events: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10</description>
+       <pubDate>Fri, 11 Dec 2026 02:34:21 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-11</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-11/flarient-podcast-2026-12-11.mp3" length="29935909" type="audio/mpeg"/>
+       <itunes:duration>1247</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>64</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-11.jpg"/>
+       <itunes:summary>In today&apos;s comprehensive broadcast for Friday, December 11, 2026, Ollie takes you across the cosmos, blending monumental deep-space astronomical revelations with local orbital mechanics and solar physics.
+
+First, we lead with the headline discovery: NASA has officially unveiled the initial high-resolution imaging from the Nancy Grace Roman Space Telescope. We break down the staggering ten-gigapixel mosaic capturing the bustling core of our Milky Way galaxy, revealing over three hundred million individual stars through dense galactic dust, alongside brand-new views of the Orion Nebula and distant galaxy clusters. We explore what this wide-field infrared capability means for future investigations into dark energy, cosmic expansion, and exoplanetary censuses.
+
+Closer to home, we track today&apos;s close planetary encounter with near-Earth asteroid 2026 XT4. Flying past Earth in tandem with the peak of the annual Geminids meteor shower—sourced from the peculiar rocky asteroid 3200 Phaethon—this dual event offers astronomers and stargazers an extraordinary window to observe near-Earth objects. We discuss what makes the Geminids so uniquely reliable, delivering rates of up to 150 meteors per hour under pristine conditions.
+
+Our space weather report examines an exceptionally tranquil magnetospheric environment. With the planetary Kp index hovering between 1 and 2.67, solar wind speeds coasting at 391.9 km/s, and a steady Dst index of -38 nT, geomagnetic disturbances remain negligible. We discuss why this quiet ionosphere is fantastic news for satellite operators and meteor chasers alike, preserving the deep-sky contrast needed for nighttime viewing.
+
+Later in the show, we tackle a viral claim circulating online suggesting advanced prehistoric humans escaped an ancient cataclysm twelve thousand years ago in spaceships and continue to visit Earth. Ollie analyses the evidence base, referencing official historical assessments from NASA&apos;s UAP Independent Study Team and the Department of Defense&apos;s All-domain Anomaly Resolution Office (AARO), explaining why the claim earns an official verdict of unverifiable.
+
+Finally, we preview upcoming planetary alignments, spotlighting Jupiter&apos;s approaching opposition in early 2027, and deliver the 72-hour solar forecast.
+
+Explore interactive dashboards and live tracking at https://flarient.com
+Read the fact-check review: https://flarient.com/fact-checker/ancient-human-spaceflight-claims-remain-unsubstantiated-by-official-data
+View upcoming celestial events: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10</itunes:summary>
      </item>
   </channel>
 </rss>
