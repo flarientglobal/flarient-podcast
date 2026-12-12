@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-11.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-12.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2107,6 +2107,35 @@ Finally, we preview upcoming planetary alignments, spotlighting Jupiter&apos;s a
 Explore interactive dashboards and live tracking at https://flarient.com
 Read the fact-check review: https://flarient.com/fact-checker/ancient-human-spaceflight-claims-remain-unsubstantiated-by-official-data
 View upcoming celestial events: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10</itunes:summary>
+     </item>
+      <item>
+       <title>Roman Reveals First Light as Asteroid 2026 XT4 Flies By</title>
+       <link>https://flarient.com/podcast/roman-reveals-first-light-as-asteroid-2026-xt4-flies-by</link>
+       <description>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient for Saturday, December 12, 2026. In this comprehensive 30-minute daily edition, host Ollie breaks down the biggest stories shaping modern astrophysics, planetary defence, and space weather.
+
+We lead with groundbreaking news from NASA as researchers reveal the first light captures from the Nancy Grace Roman Space Telescope. We explore how its rapid, wide-angle surveys of the Orion and Carina nebulas, alongside the dense galactic core of the Milky Way, are poised to transform our understanding of dark matter and exoplanet distributions. Simultaneously, we track local orbital traffic as near-Earth asteroid 2026 XT4 makes a close flyby today, just ahead of the peak of the annual Geminids meteor shower produced by asteroid 3200 Phaethon.
+
+In our space weather briefing, we analyze the current quiet conditions across Earth&apos;s magnetosphere. With the Kp index hovering between 0.67 and 2.33, solar wind speeds around 444.5 km/s, and a slightly northward Bz orientation of +2.5 nT, our technological infrastructure enjoys calm waters. We also review historical space weather records from December 12, including vibrant 2012 sub-auroral displays along Canada&apos;s Dempster Highway and moderate G1 storms accompanied by M-class solar flares in 2025.
+
+Later in the show, we explore our latest blog features: discovering the high-altitude physics of noctilucent clouds in the mesosphere (https://flarient.com/blog/noctilucent-clouds-reach-high-altitudes-in-the-mesosphere), how utility engineers protect high-voltage transformers from geomagnetically induced currents (https://flarient.com/blog/how-power-grid-operators-prepare-for-geomagnetic-storms-rvam), the kinetic mechanics keeping low-Earth satellites in perpetual freefall (https://flarient.com/blog/how-satellites-maintain-stable-orbits-in-space), and the astrophysical limits that prevent asteroids from ever outsizing planets (https://flarient.com/blog/the-physical-limits-of-asteroids-and-why-they-cannot-outsize-earth).
+
+Finally, we tackle widespread space myths in our fact-check segment and offer a 72-hour outlook for aurora chasers and stargazers alike.</description>
+       <pubDate>Sat, 12 Dec 2026 02:25:20 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-12</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-12/flarient-podcast-2026-12-12.mp3" length="32017347" type="audio/mpeg"/>
+       <itunes:duration>1333</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>65</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-12.jpg"/>
+       <itunes:summary>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient for Saturday, December 12, 2026. In this comprehensive 30-minute daily edition, host Ollie breaks down the biggest stories shaping modern astrophysics, planetary defence, and space weather.
+
+We lead with groundbreaking news from NASA as researchers reveal the first light captures from the Nancy Grace Roman Space Telescope. We explore how its rapid, wide-angle surveys of the Orion and Carina nebulas, alongside the dense galactic core of the Milky Way, are poised to transform our understanding of dark matter and exoplanet distributions. Simultaneously, we track local orbital traffic as near-Earth asteroid 2026 XT4 makes a close flyby today, just ahead of the peak of the annual Geminids meteor shower produced by asteroid 3200 Phaethon.
+
+In our space weather briefing, we analyze the current quiet conditions across Earth&apos;s magnetosphere. With the Kp index hovering between 0.67 and 2.33, solar wind speeds around 444.5 km/s, and a slightly northward Bz orientation of +2.5 nT, our technological infrastructure enjoys calm waters. We also review historical space weather records from December 12, including vibrant 2012 sub-auroral displays along Canada&apos;s Dempster Highway and moderate G1 storms accompanied by M-class solar flares in 2025.
+
+Later in the show, we explore our latest blog features: discovering the high-altitude physics of noctilucent clouds in the mesosphere (https://flarient.com/blog/noctilucent-clouds-reach-high-altitudes-in-the-mesosphere), how utility engineers protect high-voltage transformers from geomagnetically induced currents (https://flarient.com/blog/how-power-grid-operators-prepare-for-geomagnetic-storms-rvam), the kinetic mechanics keeping low-Earth satellites in perpetual freefall (https://flarient.com/blog/how-satellites-maintain-stable-orbits-in-space), and the astrophysical limits that prevent asteroids from ever outsizing planets (https://flarient.com/blog/the-physical-limits-of-asteroids-and-why-they-cannot-outsize-earth).
+
+Finally, we tackle widespread space myths in our fact-check segment and offer a 72-hour outlook for aurora chasers and stargazers alike.</itunes:summary>
      </item>
   </channel>
 </rss>
