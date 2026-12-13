@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-12.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-13.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2138,6 +2138,39 @@ In our space weather briefing, we analyze the current quiet conditions across Ea
 Later in the show, we explore our latest blog features: discovering the high-altitude physics of noctilucent clouds in the mesosphere (https://flarient.com/blog/noctilucent-clouds-reach-high-altitudes-in-the-mesosphere), how utility engineers protect high-voltage transformers from geomagnetically induced currents (https://flarient.com/blog/how-power-grid-operators-prepare-for-geomagnetic-storms-rvam), the kinetic mechanics keeping low-Earth satellites in perpetual freefall (https://flarient.com/blog/how-satellites-maintain-stable-orbits-in-space), and the astrophysical limits that prevent asteroids from ever outsizing planets (https://flarient.com/blog/the-physical-limits-of-asteroids-and-why-they-cannot-outsize-earth).
 
 Finally, we tackle widespread space myths in our fact-check segment and offer a 72-hour outlook for aurora chasers and stargazers alike.</itunes:summary>
+     </item>
+      <item>
+       <title>[WEEKLY] BepiColombo Separates at Mercury as Geminids Peak</title>
+       <link>https://flarient.com/podcast/bepicolombo-separates-at-mercury-as-geminids-peak</link>
+       <description>In this comprehensive Sunday weekly roundup for 13 December 2026, Ollie takes you across the inner solar system and into the depths of stellar astrophysics. 
+
+We begin with our lead breaking story from deep space: the joint European Space Agency (ESA) and JAXA BepiColombo mission has successfully executed its critical separation manoeuvre after an eight-year combined cruise to Mercury. We unpack how the two specialised orbiters decoupled and what lies ahead for their scientific investigations. Closer to home, Earth is entering the peak of the annual Geminids meteor shower, originating from the bizarre near-Earth asteroid 3200 Phaethon, capable of producing up to 150 meteors per hour under pristine, dark skies.
+
+Our live space weather review reveals an exceptionally quiet solar wind environment, with the Kp index hovering between 0 and 1.67, solar wind cruising at a steady 361.6 km/s, and a neutral northward interplanetary magnetic field (Bz at +0.9 nT). While auroral oval activity remains subdued, this geomagnetic calm provides ideal conditions for meteor observers and stable low Earth orbit navigation.
+
+We also examine critical operational threats in low Earth orbit with an analysis of satellite conjunction assessments and the growing menace of the Kessler syndrome. Then, we dive into space weather engineering to reveal how modern power grid operators protect high-voltage transformers from destructive geomagnetically induced currents (GICs) during severe coronal mass ejections.
+
+In our Discovery segment, we chart the evolutionary path of stars—from molecular nebulae to white dwarfs, neutron stars, and black holes—exploring how stellar nucleosynthesis created the very elements of life. Finally, we investigate a fascinating philosophical and physical claim in our Fact Check segment: is the observable universe an engineered quantum computer?
+
+Explore live solar wind data, Kp forecasts, and interactive magnetosphere tracking at https://flarient.com and find all show episodes at https://flarient.com/podcast.</description>
+       <pubDate>Sun, 13 Dec 2026 01:05:10 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-13</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-13/flarient-podcast-2026-12-13.mp3" length="25764881" type="audio/mpeg"/>
+       <itunes:duration>1073</itunes:duration>
+       <itunes:episodeType>weekly</itunes:episodeType>
+       <itunes:episode>66</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-13.jpg"/>
+       <itunes:summary>In this comprehensive Sunday weekly roundup for 13 December 2026, Ollie takes you across the inner solar system and into the depths of stellar astrophysics. 
+
+We begin with our lead breaking story from deep space: the joint European Space Agency (ESA) and JAXA BepiColombo mission has successfully executed its critical separation manoeuvre after an eight-year combined cruise to Mercury. We unpack how the two specialised orbiters decoupled and what lies ahead for their scientific investigations. Closer to home, Earth is entering the peak of the annual Geminids meteor shower, originating from the bizarre near-Earth asteroid 3200 Phaethon, capable of producing up to 150 meteors per hour under pristine, dark skies.
+
+Our live space weather review reveals an exceptionally quiet solar wind environment, with the Kp index hovering between 0 and 1.67, solar wind cruising at a steady 361.6 km/s, and a neutral northward interplanetary magnetic field (Bz at +0.9 nT). While auroral oval activity remains subdued, this geomagnetic calm provides ideal conditions for meteor observers and stable low Earth orbit navigation.
+
+We also examine critical operational threats in low Earth orbit with an analysis of satellite conjunction assessments and the growing menace of the Kessler syndrome. Then, we dive into space weather engineering to reveal how modern power grid operators protect high-voltage transformers from destructive geomagnetically induced currents (GICs) during severe coronal mass ejections.
+
+In our Discovery segment, we chart the evolutionary path of stars—from molecular nebulae to white dwarfs, neutron stars, and black holes—exploring how stellar nucleosynthesis created the very elements of life. Finally, we investigate a fascinating philosophical and physical claim in our Fact Check segment: is the observable universe an engineered quantum computer?
+
+Explore live solar wind data, Kp forecasts, and interactive magnetosphere tracking at https://flarient.com and find all show episodes at https://flarient.com/podcast.</itunes:summary>
      </item>
   </channel>
 </rss>
