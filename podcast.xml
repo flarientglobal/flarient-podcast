@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-13.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-14.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2173,6 +2173,39 @@ We also examine critical operational threats in low Earth orbit with an analysis
 In our Discovery segment, we chart the evolutionary path of stars—from molecular nebulae to white dwarfs, neutron stars, and black holes—exploring how stellar nucleosynthesis created the very elements of life. Finally, we investigate a fascinating philosophical and physical claim in our Fact Check segment: is the observable universe an engineered quantum computer?
 
 Explore live solar wind data, Kp forecasts, and interactive magnetosphere tracking at https://flarient.com and find all show episodes at https://flarient.com/podcast.</itunes:summary>
+     </item>
+      <item>
+       <title>Roman Telescope Opens Eyes as Geminid Meteors Peak Tonight</title>
+       <link>https://flarient.com/podcast/roman-telescope-opens-eyes-as-geminid-meteors-peak-tonight</link>
+       <description>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient for Monday, 14 December 2026. Today, we lead with sensational breaking news from deep space: NASA has released the very first operational images captured by the Nancy Grace Roman Space Telescope! We examine what these razor-sharp deep-field views of stellar nurseries and distant galaxies tell us about the quest to unravel dark energy and survey exoplanetary systems.
+
+Back in our immediate cosmic neighbourhood, tonight marks the peak of the annual Geminid meteor shower, originating from the enigmatic rocky parent asteroid 3200 Phaethon. With zenithal hourly rates expected to climb as high as 150 meteors per hour under dark skies, and space weather remaining remarkably placid, observers are in for a treat. We also track the close orbital passage of near-Earth asteroid 2026 XT4 and assess planetary defence monitoring efforts.
+
+In our space weather analysis, we break down current conditions from NOAA and GFZ telemetry: a calm planetary Kp index sitting between 0 and 0.67, solar wind cruising at a gentle 376.2 km/s, an interplanetary magnetic field Bz component holding near -1.3 nT, and a Dst index of -21 nT. We explain why mid-latitude aurora hunters should hold off, while satellite operators and high-frequency communicators enjoy optimal, low-drag conditions.
+
+Our deep-dive blog discussions cover the physics of planetary defence and asteroid tracking thresholds at 140 metres, the operational significance of the Maximum Usable Frequency (MUF) for radio operators, how solar flares and coronal mass ejections disrupt ground and orbital assets, and the engineering strategies power grid operators use to combat geomagnetically induced currents (GICs) during Solar Cycle 25.
+
+Finally, we tackle a major fact check investigating long-running claims that Area 51 houses reverse-engineered alien spacecraft, citing the comprehensive findings of the Department of Defense&apos;s AARO Historical Record Report.
+
+Explore interactive dashboards, real-time Kp trackers, and full articles at https://flarient.com and read our dedicated podcast show notes at https://flarient.com/podcast.</description>
+       <pubDate>Mon, 14 Dec 2026 00:46:49 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-14</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-14/flarient-podcast-2026-12-14.mp3" length="20146264" type="audio/mpeg"/>
+       <itunes:duration>839</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>67</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-14.jpg"/>
+       <itunes:summary>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient for Monday, 14 December 2026. Today, we lead with sensational breaking news from deep space: NASA has released the very first operational images captured by the Nancy Grace Roman Space Telescope! We examine what these razor-sharp deep-field views of stellar nurseries and distant galaxies tell us about the quest to unravel dark energy and survey exoplanetary systems.
+
+Back in our immediate cosmic neighbourhood, tonight marks the peak of the annual Geminid meteor shower, originating from the enigmatic rocky parent asteroid 3200 Phaethon. With zenithal hourly rates expected to climb as high as 150 meteors per hour under dark skies, and space weather remaining remarkably placid, observers are in for a treat. We also track the close orbital passage of near-Earth asteroid 2026 XT4 and assess planetary defence monitoring efforts.
+
+In our space weather analysis, we break down current conditions from NOAA and GFZ telemetry: a calm planetary Kp index sitting between 0 and 0.67, solar wind cruising at a gentle 376.2 km/s, an interplanetary magnetic field Bz component holding near -1.3 nT, and a Dst index of -21 nT. We explain why mid-latitude aurora hunters should hold off, while satellite operators and high-frequency communicators enjoy optimal, low-drag conditions.
+
+Our deep-dive blog discussions cover the physics of planetary defence and asteroid tracking thresholds at 140 metres, the operational significance of the Maximum Usable Frequency (MUF) for radio operators, how solar flares and coronal mass ejections disrupt ground and orbital assets, and the engineering strategies power grid operators use to combat geomagnetically induced currents (GICs) during Solar Cycle 25.
+
+Finally, we tackle a major fact check investigating long-running claims that Area 51 houses reverse-engineered alien spacecraft, citing the comprehensive findings of the Department of Defense&apos;s AARO Historical Record Report.
+
+Explore interactive dashboards, real-time Kp trackers, and full articles at https://flarient.com and read our dedicated podcast show notes at https://flarient.com/podcast.</itunes:summary>
      </item>
   </channel>
 </rss>
