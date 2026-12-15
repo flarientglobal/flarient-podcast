@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-14.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-15.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2207,6 +2207,49 @@ Our deep-dive blog discussions cover the physics of planetary defence and astero
 Finally, we tackle a major fact check investigating long-running claims that Area 51 houses reverse-engineered alien spacecraft, citing the comprehensive findings of the Department of Defense&apos;s AARO Historical Record Report.
 
 Explore interactive dashboards, real-time Kp trackers, and full articles at https://flarient.com and read our dedicated podcast show notes at https://flarient.com/podcast.</itunes:summary>
+     </item>
+      <item>
+       <title>NASA Boosts Artemis Lunar Mission as Geminid Meteors Peak</title>
+       <link>https://flarient.com/podcast/nasa-boosts-artemis-lunar-mission-as-geminid-meteors-peak</link>
+       <description>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient! Host Ollie brings you the latest updates in space exploration, astrophysics, and space weather for Tuesday, 15 December 2026.
+
+In our lead story, NASA announces a key partnership with Northrop Grumman to engineer a specialized kick stage for the Orion spacecraft. This propulsion module will help place the Artemis crew into a more efficient low lunar orbit ahead of the planned 2028 crewed moon landing.
+
+Meanwhile, skywatchers are treated to the peak of the Geminid meteor shower, originating from asteroid 3200 Phaethon. Ollie breaks down the viewing conditions, aided by a calm space weather environment with a Kp index sitting near 1 to 2.33.
+
+We also cover our Discovery of the Day: how binary asteroids form companions through rotational fission. In our blog review, we examine ionospheric disturbances affecting GPS and radio communications, the extreme vacuum of intergalactic space, and satellite conjunction assessments keeping Earth&apos;s orbits safe. Finally, we fact-check the theoretical claim that our universe is an engineered quantum computer.
+
+Links &amp; Resources:
+- Live Space Weather Data &amp; Aurora Forecasts: https://flarient.com
+- Podcast Episodes &amp; Show Notes: https://flarient.com/podcast
+- Blog Article - Ionospheric Disturbances: https://flarient.com/blog/causes-of-ionospheric-disturbances-during-geomagnetic-storms
+- Blog Article - Intergalactic Space: https://flarient.com/blog/defining-the-boundless-void-of-intergalactic-space
+- Blog Article - Binary Asteroids: https://flarient.com/blog/many-asteroids-travel-through-space-with-companions
+- Blog Article - Satellite Conjunctions: https://flarient.com/blog/satellite-conjunction-assessments-ensure-safe-orbital-navigation-cw43
+- Fact Check - Is the Universe a Quantum Computer?: https://flarient.com/fact-checker/is-the-universe-an-engineered-quantum-computer-a-scientific-reality-check</description>
+       <pubDate>Tue, 15 Dec 2026 02:32:35 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-15</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-15/flarient-podcast-2026-12-15.mp3" length="15364601" type="audio/mpeg"/>
+       <itunes:duration>640</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>68</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-15.jpg"/>
+       <itunes:summary>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient! Host Ollie brings you the latest updates in space exploration, astrophysics, and space weather for Tuesday, 15 December 2026.
+
+In our lead story, NASA announces a key partnership with Northrop Grumman to engineer a specialized kick stage for the Orion spacecraft. This propulsion module will help place the Artemis crew into a more efficient low lunar orbit ahead of the planned 2028 crewed moon landing.
+
+Meanwhile, skywatchers are treated to the peak of the Geminid meteor shower, originating from asteroid 3200 Phaethon. Ollie breaks down the viewing conditions, aided by a calm space weather environment with a Kp index sitting near 1 to 2.33.
+
+We also cover our Discovery of the Day: how binary asteroids form companions through rotational fission. In our blog review, we examine ionospheric disturbances affecting GPS and radio communications, the extreme vacuum of intergalactic space, and satellite conjunction assessments keeping Earth&apos;s orbits safe. Finally, we fact-check the theoretical claim that our universe is an engineered quantum computer.
+
+Links &amp; Resources:
+- Live Space Weather Data &amp; Aurora Forecasts: https://flarient.com
+- Podcast Episodes &amp; Show Notes: https://flarient.com/podcast
+- Blog Article - Ionospheric Disturbances: https://flarient.com/blog/causes-of-ionospheric-disturbances-during-geomagnetic-storms
+- Blog Article - Intergalactic Space: https://flarient.com/blog/defining-the-boundless-void-of-intergalactic-space
+- Blog Article - Binary Asteroids: https://flarient.com/blog/many-asteroids-travel-through-space-with-companions
+- Blog Article - Satellite Conjunctions: https://flarient.com/blog/satellite-conjunction-assessments-ensure-safe-orbital-navigation-cw43
+- Fact Check - Is the Universe a Quantum Computer?: https://flarient.com/fact-checker/is-the-universe-an-engineered-quantum-computer-a-scientific-reality-check</itunes:summary>
      </item>
   </channel>
 </rss>
