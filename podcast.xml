@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-15.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-16.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2252,6 +2252,39 @@ Links &amp; Resources:
 - Blog Article - Binary Asteroids: https://flarient.com/blog/many-asteroids-travel-through-space-with-companions
 - Blog Article - Satellite Conjunctions: https://flarient.com/blog/satellite-conjunction-assessments-ensure-safe-orbital-navigation-cw43
 - Fact Check - Is the Universe a Quantum Computer?: https://flarient.com/fact-checker/is-the-universe-an-engineered-quantum-computer-a-scientific-reality-check</itunes:summary>
+     </item>
+      <item>
+       <title>Roman Reaches L2, Geminids Peak &amp; Carrington Lessons</title>
+       <link>https://flarient.com/podcast/roman-reaches-l2-geminids-peak-carrington-lessons</link>
+       <description>Welcome to today&apos;s edition of the Daily Space Podcast by Flarient for Wednesday, December 16, 2026. In this comprehensive episode, Ollie breaks down the latest milestones in astronomy, space weather, and orbital science.
+
+First, our lead story covers a monumental engineering triumph: the Nancy Grace Roman Space Telescope has officially completed its deep-space insertion burn, settling into its operational halo orbit around the second Sun-Earth Lagrange point (L2). From this quiet gravitational vantage point 1.5 million kilometres behind Earth, the observatory will soon begin unraveling dark energy and surveying distant exoplanets. Alongside this achievement, skywatchers are treated tonight to the zenith of the annual Geminid meteor shower, produced by debris shed from the bizarre rocky asteroid 3200 Phaethon.
+
+Next, our Launch Report confirms quiet launch pads over the past 24 hours, giving us space to assess global orbital traffic and collision mitigation. In our Space Weather Report, we examine live telemetry from NOAA&apos;s Space Weather Prediction Center. With the Kp index sitting at a calm 1 (peaking at 3 over the last 24 hours), solar wind cruising at a gentle 424.1 km/s, and the interplanetary magnetic field (Bz) steady at -2.6 nT, geomagnetic conditions remain remarkably stable.
+
+Our Discovery segment examines the strange dynamics of asteroid 3200 Phaethon and how its thermal fracturing generates the dense meteor trails responsible for tonight&apos;s fireballs. In our Blog Highlights, we explore three crucial Flarient articles: a deep dive into the 1859 Carrington Event and the vulnerability of modern high-voltage transformers (https://flarient.com/blog/the-carrington-event-and-the-modern-threat-of-extreme-solar-weather); an essential guide to real-time aurora tracking and Kp forecasting (https://flarient.com/blog/tracking-the-lights-essential-tools-for-real-time-aurora-forecasting); and Donald Kessler&apos;s 1978 orbital cascade scenario (https://flarient.com/blog/the-kessler-syndrome-threatens-modern-orbital-infrastructure).
+
+Finally, we tackle rampant online fearmongering in our Fact Check segment, comparing doomsday asteroid claims to real planetary defence tracking regarding asteroid 2026 XN7 (https://flarient.com/blog/the-reality-of-asteroid-hazards-to-earth-n7fm), before delivering the daily brief on how low geomagnetic activity provides optimal viewing conditions for the Geminids.
+
+Explore interactive dashboards, real-time Kp trackers, and push alerts at https://flarient.com.</description>
+       <pubDate>Wed, 16 Dec 2026 02:38:29 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-16</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-16/flarient-podcast-2026-12-16.mp3" length="24741093" type="audio/mpeg"/>
+       <itunes:duration>1030</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>69</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-16.jpg"/>
+       <itunes:summary>Welcome to today&apos;s edition of the Daily Space Podcast by Flarient for Wednesday, December 16, 2026. In this comprehensive episode, Ollie breaks down the latest milestones in astronomy, space weather, and orbital science.
+
+First, our lead story covers a monumental engineering triumph: the Nancy Grace Roman Space Telescope has officially completed its deep-space insertion burn, settling into its operational halo orbit around the second Sun-Earth Lagrange point (L2). From this quiet gravitational vantage point 1.5 million kilometres behind Earth, the observatory will soon begin unraveling dark energy and surveying distant exoplanets. Alongside this achievement, skywatchers are treated tonight to the zenith of the annual Geminid meteor shower, produced by debris shed from the bizarre rocky asteroid 3200 Phaethon.
+
+Next, our Launch Report confirms quiet launch pads over the past 24 hours, giving us space to assess global orbital traffic and collision mitigation. In our Space Weather Report, we examine live telemetry from NOAA&apos;s Space Weather Prediction Center. With the Kp index sitting at a calm 1 (peaking at 3 over the last 24 hours), solar wind cruising at a gentle 424.1 km/s, and the interplanetary magnetic field (Bz) steady at -2.6 nT, geomagnetic conditions remain remarkably stable.
+
+Our Discovery segment examines the strange dynamics of asteroid 3200 Phaethon and how its thermal fracturing generates the dense meteor trails responsible for tonight&apos;s fireballs. In our Blog Highlights, we explore three crucial Flarient articles: a deep dive into the 1859 Carrington Event and the vulnerability of modern high-voltage transformers (https://flarient.com/blog/the-carrington-event-and-the-modern-threat-of-extreme-solar-weather); an essential guide to real-time aurora tracking and Kp forecasting (https://flarient.com/blog/tracking-the-lights-essential-tools-for-real-time-aurora-forecasting); and Donald Kessler&apos;s 1978 orbital cascade scenario (https://flarient.com/blog/the-kessler-syndrome-threatens-modern-orbital-infrastructure).
+
+Finally, we tackle rampant online fearmongering in our Fact Check segment, comparing doomsday asteroid claims to real planetary defence tracking regarding asteroid 2026 XN7 (https://flarient.com/blog/the-reality-of-asteroid-hazards-to-earth-n7fm), before delivering the daily brief on how low geomagnetic activity provides optimal viewing conditions for the Geminids.
+
+Explore interactive dashboards, real-time Kp trackers, and push alerts at https://flarient.com.</itunes:summary>
      </item>
   </channel>
 </rss>
