@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-16.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-17.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2289,6 +2289,51 @@ Our Discovery segment examines the strange dynamics of asteroid 3200 Phaethon an
 Finally, we tackle rampant online fearmongering in our Fact Check segment, comparing doomsday asteroid claims to real planetary defence tracking regarding asteroid 2026 XN7 (https://flarient.com/blog/the-reality-of-asteroid-hazards-to-earth-n7fm), before delivering the daily brief on how low geomagnetic activity provides optimal viewing conditions for the Geminids.
 
 Explore interactive dashboards, real-time Kp trackers, and push alerts at https://flarient.com.</itunes:summary>
+     </item>
+      <item>
+       <title>NASA&apos;s IMAP Reveals Scalloped Boundary of Heliosphere</title>
+       <link>https://flarient.com/podcast/nasas-imap-reveals-scalloped-boundary-of-heliosphere</link>
+       <description>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient! Today is Thursday, December 17, 2026, and we are unpacking massive revelations about the outer perimeter of our solar system alongside our daily cosmic updates.
+
+First up in our lead story, NASA scientists presenting at the American Geophysical Union have unveiled astonishing new observations from the IMAP probe. Far from being a static, neatly rounded boundary, the edge of our heliosphere—the heliopause where solar plasma confronts the interstellar medium—is dynamically scalloped, wrinkled, and constantly reshaped by complex magnetic pressures. We examine what this dynamic shield means for filtering dangerous galactic cosmic radiation and how these outer fluctuations trickle down to affect satellite orbits and GPS precision right here at home.
+
+Simultaneously, we check in on near-Earth asteroid 2026 XP5 as it makes its close approach past Earth, underscoring why tracking these ancient space rocks remains critical. In our space weather briefing, we analyze the current ultra-calm geomagnetic state, with the Kp index sitting at a tranquil 0, solar wind cruising at a gentle 394.1 km/s, and a Bz reading of -2.5 nT.
+
+Later, we explore Flarient&apos;s latest deep-dive articles covering the physics of solar flares across Solar Cycle 25, the magnetic cauldrons of sunspots, and the diverse taxonomic makeup of asteroids from carbonaceous rubble piles to metallic cores. Finally, we look ahead to 2027&apos;s major celestial events, including Comet 4P/Faye&apos;s perihelion and Jupiter&apos;s brilliant opposition.
+
+Links mentioned in this episode:
+- Daily Brief: Asteroid 2026 XP5 and the dynamic heliosphere: https://flarient.com
+- Solar Flares Are Regular Occurrences: https://flarient.com/blog/solar-flares-are-regular-occurrences-in-our-active-space-environment
+- Sunspots and Solar Flares - The Engines of Space Weather: https://flarient.com/blog/sunspots-and-solar-flares-the-engines-of-space-weather
+- Defining the Boundary Between Our Solar System and Interstellar Space: https://flarient.com/blog/defining-the-boundary-between-our-solar-system-and-interstellar-space
+- The Diverse Composition of Asteroids: https://flarient.com/blog/the-diverse-composition-of-asteroids
+- Solar Flares Shape the Dynamic Space Environment: https://flarient.com/blog/solar-flares-shape-the-dynamic-space-environment
+- Comet 4P/Faye Space Event: https://flarient.com/space-events/comet-4p-2027-03-15
+- Jupiter at Opposition: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10</description>
+       <pubDate>Thu, 17 Dec 2026 13:43:01 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-17</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-17/flarient-podcast-2026-12-17.mp3" length="23233933" type="audio/mpeg"/>
+       <itunes:duration>968</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>70</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-17.jpg"/>
+       <itunes:summary>Welcome to today&apos;s episode of the Daily Space Podcast by Flarient! Today is Thursday, December 17, 2026, and we are unpacking massive revelations about the outer perimeter of our solar system alongside our daily cosmic updates.
+
+First up in our lead story, NASA scientists presenting at the American Geophysical Union have unveiled astonishing new observations from the IMAP probe. Far from being a static, neatly rounded boundary, the edge of our heliosphere—the heliopause where solar plasma confronts the interstellar medium—is dynamically scalloped, wrinkled, and constantly reshaped by complex magnetic pressures. We examine what this dynamic shield means for filtering dangerous galactic cosmic radiation and how these outer fluctuations trickle down to affect satellite orbits and GPS precision right here at home.
+
+Simultaneously, we check in on near-Earth asteroid 2026 XP5 as it makes its close approach past Earth, underscoring why tracking these ancient space rocks remains critical. In our space weather briefing, we analyze the current ultra-calm geomagnetic state, with the Kp index sitting at a tranquil 0, solar wind cruising at a gentle 394.1 km/s, and a Bz reading of -2.5 nT.
+
+Later, we explore Flarient&apos;s latest deep-dive articles covering the physics of solar flares across Solar Cycle 25, the magnetic cauldrons of sunspots, and the diverse taxonomic makeup of asteroids from carbonaceous rubble piles to metallic cores. Finally, we look ahead to 2027&apos;s major celestial events, including Comet 4P/Faye&apos;s perihelion and Jupiter&apos;s brilliant opposition.
+
+Links mentioned in this episode:
+- Daily Brief: Asteroid 2026 XP5 and the dynamic heliosphere: https://flarient.com
+- Solar Flares Are Regular Occurrences: https://flarient.com/blog/solar-flares-are-regular-occurrences-in-our-active-space-environment
+- Sunspots and Solar Flares - The Engines of Space Weather: https://flarient.com/blog/sunspots-and-solar-flares-the-engines-of-space-weather
+- Defining the Boundary Between Our Solar System and Interstellar Space: https://flarient.com/blog/defining-the-boundary-between-our-solar-system-and-interstellar-space
+- The Diverse Composition of Asteroids: https://flarient.com/blog/the-diverse-composition-of-asteroids
+- Solar Flares Shape the Dynamic Space Environment: https://flarient.com/blog/solar-flares-shape-the-dynamic-space-environment
+- Comet 4P/Faye Space Event: https://flarient.com/space-events/comet-4p-2027-03-15
+- Jupiter at Opposition: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10</itunes:summary>
      </item>
   </channel>
 </rss>
