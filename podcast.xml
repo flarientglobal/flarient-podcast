@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-17.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-18.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2336,6 +2336,51 @@ Links mentioned in this episode:
 - Solar Flares Shape the Dynamic Space Environment: https://flarient.com/blog/solar-flares-shape-the-dynamic-space-environment
 - Comet 4P/Faye Space Event: https://flarient.com/space-events/comet-4p-2027-03-15
 - Jupiter at Opposition: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10</itunes:summary>
+     </item>
+      <item>
+       <title>Ariane 6 Launch, Geminids Peak, and Solar Myths Busted</title>
+       <link>https://flarient.com/podcast/ariane-6-launch-geminids-peak-and-solar-myths-busted</link>
+       <description>Welcome to the Daily Space Podcast by Flarient for Friday, December 18, 2026. In today&apos;s jam-packed episode, host Ollie explores a remarkably busy evening in the cosmos and orbital aerospace, set against a backdrop of whisper-quiet space weather.
+
+First, our breaking news and launch report examine the European Space Agency&apos;s launch of the Ariane 6 rocket from Kourou, French Guiana. Slated for 7:36 p.m. EST, this milestone mission carries the next-generation Metop-SGB1 meteorological satellite, designed to enhance weather forecasting accuracy and climate monitoring across the globe. We analyze the launch window and why today&apos;s settled space conditions provide the perfect environment for orbital insertion.
+
+Simultaneously, skywatchers are treated to the annual peak of the Geminids meteor shower, generating zenithal hourly rates of up to 150 meteors per hour. We trace the origins of these blazing streaks back to the peculiar near-Earth asteroid 3200 Phaethon and discuss the simultaneous close passage of near-Earth asteroid 2026 XP5.
+
+In our space weather report, Ollie breaks down the live telemetry from NOAA&apos;s Space Weather Prediction Center. With planetary Kp index values flatlining near zero, a 24-hour maximum of just 1.67, and solar wind speeds purring along at a gentle 359.1 kilometres per second, geomagnetic conditions are deeply quiescent. We examine what an extended magnetopause standoff distance and a Dst index around -10 to -24 nT mean for satellite drag and communications.
+
+Later, we tackle four major features from the Flarient blog. We investigate the mechanical ballet of orbital mechanics and how satellites maintain stable orbits through continuous free fall. We detail the operational tactics satellite operators deploy to mitigate solar storm charging, surface anomalies, and atmospheric expansion. Then, we dismantle the popular pseudoscience claim linking solar flares to tectonic earthquakes, explaining why geophysics rejects any coupling between induced geomagnetic currents and subterranean fault lines.
+
+Articles discussed in this episode:
+- How Satellites Monitor Space Weather: https://flarient.com/blog/how-satellites-monitor-space-weather-zzyf
+- The Relationship Between Solar Flares and Earthquakes: https://flarient.com/blog/the-relationship-between-solar-flares-and-earthquakes
+- How Satellite Operators Mitigate Space Weather Risks: https://flarient.com/blog/how-satellite-operators-mitigate-space-weather-risks
+- How Satellites Maintain Stable Orbits in Space: https://flarient.com/blog/how-satellites-maintain-stable-orbits-in-space-9vdi
+
+For real-time dashboards, live Kp tracking, and aurora updates, visit flarient.com.</description>
+       <pubDate>Fri, 18 Dec 2026 13:18:50 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-18</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-18/flarient-podcast-2026-12-18.mp3" length="31591028" type="audio/mpeg"/>
+       <itunes:duration>1316</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>71</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-18.jpg"/>
+       <itunes:summary>Welcome to the Daily Space Podcast by Flarient for Friday, December 18, 2026. In today&apos;s jam-packed episode, host Ollie explores a remarkably busy evening in the cosmos and orbital aerospace, set against a backdrop of whisper-quiet space weather.
+
+First, our breaking news and launch report examine the European Space Agency&apos;s launch of the Ariane 6 rocket from Kourou, French Guiana. Slated for 7:36 p.m. EST, this milestone mission carries the next-generation Metop-SGB1 meteorological satellite, designed to enhance weather forecasting accuracy and climate monitoring across the globe. We analyze the launch window and why today&apos;s settled space conditions provide the perfect environment for orbital insertion.
+
+Simultaneously, skywatchers are treated to the annual peak of the Geminids meteor shower, generating zenithal hourly rates of up to 150 meteors per hour. We trace the origins of these blazing streaks back to the peculiar near-Earth asteroid 3200 Phaethon and discuss the simultaneous close passage of near-Earth asteroid 2026 XP5.
+
+In our space weather report, Ollie breaks down the live telemetry from NOAA&apos;s Space Weather Prediction Center. With planetary Kp index values flatlining near zero, a 24-hour maximum of just 1.67, and solar wind speeds purring along at a gentle 359.1 kilometres per second, geomagnetic conditions are deeply quiescent. We examine what an extended magnetopause standoff distance and a Dst index around -10 to -24 nT mean for satellite drag and communications.
+
+Later, we tackle four major features from the Flarient blog. We investigate the mechanical ballet of orbital mechanics and how satellites maintain stable orbits through continuous free fall. We detail the operational tactics satellite operators deploy to mitigate solar storm charging, surface anomalies, and atmospheric expansion. Then, we dismantle the popular pseudoscience claim linking solar flares to tectonic earthquakes, explaining why geophysics rejects any coupling between induced geomagnetic currents and subterranean fault lines.
+
+Articles discussed in this episode:
+- How Satellites Monitor Space Weather: https://flarient.com/blog/how-satellites-monitor-space-weather-zzyf
+- The Relationship Between Solar Flares and Earthquakes: https://flarient.com/blog/the-relationship-between-solar-flares-and-earthquakes
+- How Satellite Operators Mitigate Space Weather Risks: https://flarient.com/blog/how-satellite-operators-mitigate-space-weather-risks
+- How Satellites Maintain Stable Orbits in Space: https://flarient.com/blog/how-satellites-maintain-stable-orbits-in-space-9vdi
+
+For real-time dashboards, live Kp tracking, and aurora updates, visit flarient.com.</itunes:summary>
      </item>
   </channel>
 </rss>
