@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-18.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-19.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2383,6 +2383,47 @@ Articles discussed in this episode:
 - How Satellites Maintain Stable Orbits in Space: https://flarient.com/blog/how-satellites-maintain-stable-orbits-in-space-9vdi
 
 For real-time dashboards, live Kp tracking, and aurora updates, visit flarient.com.</itunes:summary>
+     </item>
+      <item>
+       <title>COSPAR Unveils Space Weather Blueprint &amp; Geminids Peak</title>
+       <link>https://flarient.com/podcast/cospar-unveils-space-weather-blueprint-geminids-peak</link>
+       <description>In today&apos;s comprehensive episode for Saturday, December 19, 2026, Ollie breaks down the landmark space weather resilience roadmap recently released by an international coalition of over 300 experts coordinated by COSPAR. Featuring 119 targeted recommendations across forecasting, infrastructure hardening, and research, this document sets a new global standard for shielding satellite constellations, electrical grids, and GNSS systems from catastrophic geomagnetic disturbances.
+
+We also examine tonight&apos;s peak of the spectacular Geminids meteor shower, which originates from the near-Earth asteroid 3200 Phaethon and promises up to 150 meteors per hour under pristine, quiet space weather conditions. Our daily space weather report breaks down the latest live telemetry from NOAA and SWPC, where the planetary Kp index sits at a calm zero, solar wind crawls at just 305.1 kilometers per second, and Bz remains stable at -1.6 nanoteslas—offering optimal conditions for amateur radio propagation and skywatching.
+
+In our discovery and science focus, we explore the tantalizing prospects for extraterrestrial life within our own cosmic backyard, detailing Europa&apos;s tidally heated subsurface saltwater oceans, Enceladus&apos;s cryovolcanic vapor plumes, and ancient martian riverbeds. We also dive deep into orbital dynamics, unpacking how the subtle Yarkovsky effect uses uneven thermal re-radiation to alter asteroid paths over millions of years, alongside an in-depth look at how satellite operators mitigate surface charging and atmospheric drag.
+
+Finally, we tackle the persistent sensationalist claim that a solar flare could physically destroy planet Earth, explaining the vital physics of electromagnetic radiation versus physical mass and why our magnetosphere keeps the planet safe.
+
+Relevant links:
+- COSPAR Space Weather Roadmap &amp; Geminids Peak: https://flarient.com
+- The Orbital Mechanics Governing Asteroid Motion: https://flarient.com/blog/the-orbital-mechanics-governing-asteroid-motion
+- Solar Flares Cannot Destroy the Earth: https://flarient.com/blog/solar-flares-cannot-destroy-the-earth
+- Satellite Operators Mitigate Space Weather Risks: https://flarient.com/blog/satellite-operators-mitigate-space-weather-risks
+- The Search for Extraterrestrial Life in Our Solar System: https://flarient.com/blog/the-search-for-extraterrestrial-life-in-our-solar-system
+- Comet 4P/Faye Watch: https://flarient.com/space-events/comet-4p-2027-03-15</description>
+       <pubDate>Sat, 19 Dec 2026 12:45:45 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-19</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-19/flarient-podcast-2026-12-19.mp3" length="31616105" type="audio/mpeg"/>
+       <itunes:duration>1317</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>72</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-19.jpg"/>
+       <itunes:summary>In today&apos;s comprehensive episode for Saturday, December 19, 2026, Ollie breaks down the landmark space weather resilience roadmap recently released by an international coalition of over 300 experts coordinated by COSPAR. Featuring 119 targeted recommendations across forecasting, infrastructure hardening, and research, this document sets a new global standard for shielding satellite constellations, electrical grids, and GNSS systems from catastrophic geomagnetic disturbances.
+
+We also examine tonight&apos;s peak of the spectacular Geminids meteor shower, which originates from the near-Earth asteroid 3200 Phaethon and promises up to 150 meteors per hour under pristine, quiet space weather conditions. Our daily space weather report breaks down the latest live telemetry from NOAA and SWPC, where the planetary Kp index sits at a calm zero, solar wind crawls at just 305.1 kilometers per second, and Bz remains stable at -1.6 nanoteslas—offering optimal conditions for amateur radio propagation and skywatching.
+
+In our discovery and science focus, we explore the tantalizing prospects for extraterrestrial life within our own cosmic backyard, detailing Europa&apos;s tidally heated subsurface saltwater oceans, Enceladus&apos;s cryovolcanic vapor plumes, and ancient martian riverbeds. We also dive deep into orbital dynamics, unpacking how the subtle Yarkovsky effect uses uneven thermal re-radiation to alter asteroid paths over millions of years, alongside an in-depth look at how satellite operators mitigate surface charging and atmospheric drag.
+
+Finally, we tackle the persistent sensationalist claim that a solar flare could physically destroy planet Earth, explaining the vital physics of electromagnetic radiation versus physical mass and why our magnetosphere keeps the planet safe.
+
+Relevant links:
+- COSPAR Space Weather Roadmap &amp; Geminids Peak: https://flarient.com
+- The Orbital Mechanics Governing Asteroid Motion: https://flarient.com/blog/the-orbital-mechanics-governing-asteroid-motion
+- Solar Flares Cannot Destroy the Earth: https://flarient.com/blog/solar-flares-cannot-destroy-the-earth
+- Satellite Operators Mitigate Space Weather Risks: https://flarient.com/blog/satellite-operators-mitigate-space-weather-risks
+- The Search for Extraterrestrial Life in Our Solar System: https://flarient.com/blog/the-search-for-extraterrestrial-life-in-our-solar-system
+- Comet 4P/Faye Watch: https://flarient.com/space-events/comet-4p-2027-03-15</itunes:summary>
      </item>
   </channel>
 </rss>
