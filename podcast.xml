@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-19.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-20.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2426,6 +2426,37 @@ Relevant links:
 - Satellite Operators Mitigate Space Weather Risks: https://flarient.com/blog/satellite-operators-mitigate-space-weather-risks
 - The Search for Extraterrestrial Life in Our Solar System: https://flarient.com/blog/the-search-for-extraterrestrial-life-in-our-solar-system
 - Comet 4P/Faye Watch: https://flarient.com/space-events/comet-4p-2027-03-15</itunes:summary>
+     </item>
+      <item>
+       <title>[WEEKLY] G1 Storm Watch &amp; Asteroid 2026 YP Flyby</title>
+       <link>https://flarient.com/podcast/g1-storm-watch-asteroid-2026-yp-flyby</link>
+       <description>Welcome to the Sunday weekly roundup edition of the Daily Space Podcast by Flarient with your host, Ollie. Today is Sunday, 20 December 2026, and we are tracking a dynamic convergence of solar activity and near-Earth orbital phenomena.
+
+In our lead story, NOAA&apos;s Space Weather Prediction Center has issued a G1 minor geomagnetic storm watch for 20 and 21 December, following the departure of a slow-moving coronal mass ejection from the Sun on 17 December. We break down the real-time telemetry, including solar wind speeds hovering near 420.5 kilometres per second, a quiet interplanetary magnetic field Bz component resting at -1.1 nanoteslas, and current baseline Kp levels sitting at calm sub-1 values before the anticipated shock front arrives.
+
+We also examine asteroid 2026 YP as it makes its close approach to Earth today, alongside ideal viewing geometry for the International Space Station, currently experiencing a period of continuous solar illumination over the Southern Hemisphere. In our science deep dive, we explore whether ancient asteroids could harbour microbial life within thermally insulated subsurface pockets, shielded from cosmic radiation.
+
+Later in the show, we explore how coronal holes funnel high-speed solar wind streams toward our magnetosphere, and unpack the fascinating phenomenon of auroral flutter—where radio waves scatter across turbulent ionised plasma curtains. Finally, we review how satellite operators and power grid managers utilize commercial space weather forecasting to mitigate orbital drag, surface charging, and high-frequency communication blackouts during Solar Cycle 25.
+
+Explore live solar telemetry, auroral maps, and real-time alerts at https://flarient.com
+Browse past episodes and transcripts at https://flarient.com/podcast</description>
+       <pubDate>Sun, 20 Dec 2026 12:47:21 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-20</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-20/flarient-podcast-2026-12-20.mp3" length="22565602" type="audio/mpeg"/>
+       <itunes:duration>940</itunes:duration>
+       <itunes:episodeType>weekly</itunes:episodeType>
+       <itunes:episode>73</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-20.jpg"/>
+       <itunes:summary>Welcome to the Sunday weekly roundup edition of the Daily Space Podcast by Flarient with your host, Ollie. Today is Sunday, 20 December 2026, and we are tracking a dynamic convergence of solar activity and near-Earth orbital phenomena.
+
+In our lead story, NOAA&apos;s Space Weather Prediction Center has issued a G1 minor geomagnetic storm watch for 20 and 21 December, following the departure of a slow-moving coronal mass ejection from the Sun on 17 December. We break down the real-time telemetry, including solar wind speeds hovering near 420.5 kilometres per second, a quiet interplanetary magnetic field Bz component resting at -1.1 nanoteslas, and current baseline Kp levels sitting at calm sub-1 values before the anticipated shock front arrives.
+
+We also examine asteroid 2026 YP as it makes its close approach to Earth today, alongside ideal viewing geometry for the International Space Station, currently experiencing a period of continuous solar illumination over the Southern Hemisphere. In our science deep dive, we explore whether ancient asteroids could harbour microbial life within thermally insulated subsurface pockets, shielded from cosmic radiation.
+
+Later in the show, we explore how coronal holes funnel high-speed solar wind streams toward our magnetosphere, and unpack the fascinating phenomenon of auroral flutter—where radio waves scatter across turbulent ionised plasma curtains. Finally, we review how satellite operators and power grid managers utilize commercial space weather forecasting to mitigate orbital drag, surface charging, and high-frequency communication blackouts during Solar Cycle 25.
+
+Explore live solar telemetry, auroral maps, and real-time alerts at https://flarient.com
+Browse past episodes and transcripts at https://flarient.com/podcast</itunes:summary>
      </item>
   </channel>
 </rss>
