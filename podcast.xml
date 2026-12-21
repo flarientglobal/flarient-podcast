@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-20.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-21.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2459,6 +2459,53 @@ Later in the show, we explore how coronal holes funnel high-speed solar wind str
 
 Explore live solar telemetry, auroral maps, and real-time alerts at https://flarient.com
 Browse past episodes and transcripts at https://flarient.com/podcast</itunes:summary>
+     </item>
+      <item>
+       <title>Asteroid 2026 YP Passes Earth Amid Solar Data Gaps</title>
+       <link>https://flarient.com/podcast/asteroid-2026-yp-passes-earth-amid-solar-data-gaps</link>
+       <description>Welcome to another edition of the Daily Space Podcast by Flarient. Today, host Ollie guides you through the latest updates in astronomy, space weather, and orbital mechanics for Monday, December 21, 2026.
+
+In this episode, we lead with the daily brief focusing on near-Earth asteroid 2026 YP as it cruises past our planet. We examine the ongoing challenges researchers face regarding solar wind tracking, specifically the need for better real-time observations of the interplanetary magnetic field&apos;s Bz component to accurately forecast geomagnetic storms.
+
+We dive into our comprehensive space weather report, breaking down the current quiet geomagnetic environment. With a latest K-index sitting calm at 1, a solar wind speed of 366.5 km/s, and a Dst estimate of -36 nT, we explore what these numbers mean for satellite operators, GNSS accuracy, and upper atmospheric drag.
+
+Our blog article segment covers essential topics from our archive, including real-time satellite tracking, the growing threat of orbital congestion and the Kessler Syndrome, solar flare dynamics during Solar Cycle 25, and innovative active debris removal technologies led by companies like Astroscale and ClearSpace. We also look ahead to upcoming cosmic milestones, including Jupiter&apos;s upcoming opposition in January 2027.
+
+Finally, we wrap up with practical ways to stay connected through flarient.com, where you can access real-time K-index charts, interactive dashboards, and aurora forecasts. Be sure to subscribe on your favorite podcast platform and download the official Flarient app for live storm alerts.
+
+Links and resources mentioned in today&apos;s episode:
+- Track live space weather and K-index: https://flarient.com
+- Jupiter at Opposition: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10
+- Read our blog on Tracking Satellites in Real Time: https://flarient.com/blog/tracking-satellites-in-real-time-ddjs
+- Explore The Kessler Syndrome Threatens Orbital Stability: https://flarient.com/blog/the-kessler-syndrome-threatens-orbital-stability
+- Understand Solar Flares and Solar Cycles: https://flarient.com/blog/solar-flares-and-the-dynamics-of-solar-cycles
+- Discover Companies Leading Debris Removal: https://flarient.com/blog/companies-leading-the-charge-in-space-debris-removal
+- Review Historical Earth Impacts: https://flarient.com/blog/historical-impact-of-earth-impacts</description>
+       <pubDate>Mon, 21 Dec 2026 18:51:34 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-21</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-21/flarient-podcast-2026-12-21.mp3" length="10479487" type="audio/mpeg"/>
+       <itunes:duration>436</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>74</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-21.jpg"/>
+       <itunes:summary>Welcome to another edition of the Daily Space Podcast by Flarient. Today, host Ollie guides you through the latest updates in astronomy, space weather, and orbital mechanics for Monday, December 21, 2026.
+
+In this episode, we lead with the daily brief focusing on near-Earth asteroid 2026 YP as it cruises past our planet. We examine the ongoing challenges researchers face regarding solar wind tracking, specifically the need for better real-time observations of the interplanetary magnetic field&apos;s Bz component to accurately forecast geomagnetic storms.
+
+We dive into our comprehensive space weather report, breaking down the current quiet geomagnetic environment. With a latest K-index sitting calm at 1, a solar wind speed of 366.5 km/s, and a Dst estimate of -36 nT, we explore what these numbers mean for satellite operators, GNSS accuracy, and upper atmospheric drag.
+
+Our blog article segment covers essential topics from our archive, including real-time satellite tracking, the growing threat of orbital congestion and the Kessler Syndrome, solar flare dynamics during Solar Cycle 25, and innovative active debris removal technologies led by companies like Astroscale and ClearSpace. We also look ahead to upcoming cosmic milestones, including Jupiter&apos;s upcoming opposition in January 2027.
+
+Finally, we wrap up with practical ways to stay connected through flarient.com, where you can access real-time K-index charts, interactive dashboards, and aurora forecasts. Be sure to subscribe on your favorite podcast platform and download the official Flarient app for live storm alerts.
+
+Links and resources mentioned in today&apos;s episode:
+- Track live space weather and K-index: https://flarient.com
+- Jupiter at Opposition: https://flarient.com/space-events/planetary-jupiter-opposition-2027-01-10
+- Read our blog on Tracking Satellites in Real Time: https://flarient.com/blog/tracking-satellites-in-real-time-ddjs
+- Explore The Kessler Syndrome Threatens Orbital Stability: https://flarient.com/blog/the-kessler-syndrome-threatens-orbital-stability
+- Understand Solar Flares and Solar Cycles: https://flarient.com/blog/solar-flares-and-the-dynamics-of-solar-cycles
+- Discover Companies Leading Debris Removal: https://flarient.com/blog/companies-leading-the-charge-in-space-debris-removal
+- Review Historical Earth Impacts: https://flarient.com/blog/historical-impact-of-earth-impacts</itunes:summary>
      </item>
   </channel>
 </rss>
