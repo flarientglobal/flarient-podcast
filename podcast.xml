@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-21.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-22.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2507,6 +2507,45 @@ Links and resources mentioned in today&apos;s episode:
 - Understand Solar Flares and Solar Cycles: https://flarient.com/blog/solar-flares-and-the-dynamics-of-solar-cycles
 - Discover Companies Leading Debris Removal: https://flarient.com/blog/companies-leading-the-charge-in-space-debris-removal
 - Review Historical Earth Impacts: https://flarient.com/blog/historical-impact-of-earth-impacts</itunes:summary>
+     </item>
+      <item>
+       <title>BepiColombo Sunshield Glitch and Asteroid 2026 YP Flyby</title>
+       <link>https://flarient.com/podcast/bepicolombo-sunshield-glitch-and-asteroid-2026-yp-flyby</link>
+       <description>In today&apos;s episode, we dive into the latest developments from the European Space Agency regarding the BepiColombo mission. ESA controllers are currently managing a challenging situation where the Mercury Planetary Orbiter&apos;s sunshield failed to eject as planned. We discuss the thermal implications and what this means for the mission&apos;s sensitive instrumentation. 
+
+We also track the trajectory of near-Earth asteroid 2026 YP as it completes its scheduled flyby of our planet. While the space environment remains relatively calm, these events remind us of the constant vigilance required in space operations. 
+
+Our space weather segment covers today&apos;s stable Kp index and provides an update on solar wind speeds, keeping you informed on the health of our magnetosphere. We also take a moment to explore the mechanics of Sun-Synchronous Orbits (SSO) and why they are the gold standard for Earth observation satellites. 
+
+Finally, we revisit the fundamentals of the solar cycle, helping you understand how Solar Cycle 25 influences our daily lives, from power grid stability to GPS accuracy. 
+
+Key resources mentioned:
+- Understanding Sun-Synchronous Orbits: https://flarient.com/blog/understanding-the-utility-of-sun-synchronous-orbits
+- Solar Cycle impact on space weather: https://flarient.com/blog/understanding-the-solar-cycle-and-its-impact-on-space-weather-qfqm
+- Asteroid tracking via NASA CNEOS: https://cneos.jpl.nasa.gov/
+
+Stay informed and keep your eyes on the stars with Flarient.</description>
+       <pubDate>Tue, 22 Dec 2026 14:31:47 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-22</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-22/flarient-podcast-2026-12-22.mp3" length="5894062" type="audio/mpeg"/>
+       <itunes:duration>245</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>75</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-22.jpg"/>
+       <itunes:summary>In today&apos;s episode, we dive into the latest developments from the European Space Agency regarding the BepiColombo mission. ESA controllers are currently managing a challenging situation where the Mercury Planetary Orbiter&apos;s sunshield failed to eject as planned. We discuss the thermal implications and what this means for the mission&apos;s sensitive instrumentation. 
+
+We also track the trajectory of near-Earth asteroid 2026 YP as it completes its scheduled flyby of our planet. While the space environment remains relatively calm, these events remind us of the constant vigilance required in space operations. 
+
+Our space weather segment covers today&apos;s stable Kp index and provides an update on solar wind speeds, keeping you informed on the health of our magnetosphere. We also take a moment to explore the mechanics of Sun-Synchronous Orbits (SSO) and why they are the gold standard for Earth observation satellites. 
+
+Finally, we revisit the fundamentals of the solar cycle, helping you understand how Solar Cycle 25 influences our daily lives, from power grid stability to GPS accuracy. 
+
+Key resources mentioned:
+- Understanding Sun-Synchronous Orbits: https://flarient.com/blog/understanding-the-utility-of-sun-synchronous-orbits
+- Solar Cycle impact on space weather: https://flarient.com/blog/understanding-the-solar-cycle-and-its-impact-on-space-weather-qfqm
+- Asteroid tracking via NASA CNEOS: https://cneos.jpl.nasa.gov/
+
+Stay informed and keep your eyes on the stars with Flarient.</itunes:summary>
      </item>
   </channel>
 </rss>
