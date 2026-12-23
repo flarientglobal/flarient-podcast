@@ -10,7 +10,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-22.jpg"/>
+    <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-23.jpg"/>
     <itunes:owner>
       <itunes:name>Flarient</itunes:name>
       <itunes:email>podcast@flarient.com</itunes:email>
@@ -2548,6 +2548,39 @@ Key resources mentioned:
 - Asteroid tracking via NASA CNEOS: https://cneos.jpl.nasa.gov/
 
 Stay informed and keep your eyes on the stars with Flarient.</itunes:summary>
+     </item>
+      <item>
+       <title>Asteroid 2026 YP Flyby and LOFAR Unveils 4,000 Deep Space Jets</title>
+       <link>https://flarient.com/podcast/asteroid-2026-yp-flyby-and-lofar-unveils-4000-deep-space-jets</link>
+       <description>Welcome to the Daily Space Podcast by Flarient for Wednesday, December 23, 2026. In today&apos;s comprehensive briefing, host Ollie breaks down everything happening across our local space environment and the wider cosmos.
+
+First in breaking news and our discovery feature, we unpack a monumental astronomical release from an international team led by Durham University using the Low-Frequency Array (LOFAR). By achieving a staggering 20-fold improvement in angular resolution, astronomers have unveiled more than 4,000 ultra-sharp radio images capturing relativistic jets erupting from supermassive black holes, gravitational lenses, and galactic evolution in unprecedented detail.
+
+Next, our launch desk notes a rare quiet stretch in orbital launches, before transitioning directly into our live space weather diagnostic. We evaluate current planetary Kp levels hovering between 0 and 2.67, with quiet solar wind speeds clocking in at 319.5 km/s, northward interplanetary magnetic field (Bz) holding at 0.6 nT, and Dst settled between -17 and -24 nT. We explain why Earth&apos;s magnetosphere remains remarkably undisturbed, keeping aurora activity subdued to high latitudes at around 17% maximum probability.
+
+In our space events and fact check segments, we examine the notable close approach of asteroid 2026 YP. We dismantle common misconceptions, clarifying the fundamental physical distinction between orbital gravitational mechanics and space weather phenomena—confirming that an asteroid flyby cannot induce geomagnetic storms or trigger auroral displays.
+
+Finally, we review four timely articles from the Flarient blog covering the direct impacts of solar flares versus coronal mass ejections on modern electrical grids, commercial space weather forecasting services for enterprise risk management, the mechanics of the roughly 11-year solar cycle, and the frontiers of deep space beyond the heliopause.
+
+Explore interactive dashboards and live indices at https://flarient.com and find full show notes at https://flarient.com/podcast.</description>
+       <pubDate>Wed, 23 Dec 2026 14:17:00 GMT</pubDate>
+       <guid isPermaLink="false">flarient-podcast-2026-12-23</guid>
+       <enclosure url="https://github.com/flarientglobal/flarient-podcast/releases/download/podcast-2026-12-23/flarient-podcast-2026-12-23.mp3" length="28349135" type="audio/mpeg"/>
+       <itunes:duration>1181</itunes:duration>
+       <itunes:episodeType>daily</itunes:episodeType>
+       <itunes:episode>76</itunes:episode>
+      <itunes:image href="https://flarientglobal.github.io/flarient-podcast/covers/cover-2026-12-23.jpg"/>
+       <itunes:summary>Welcome to the Daily Space Podcast by Flarient for Wednesday, December 23, 2026. In today&apos;s comprehensive briefing, host Ollie breaks down everything happening across our local space environment and the wider cosmos.
+
+First in breaking news and our discovery feature, we unpack a monumental astronomical release from an international team led by Durham University using the Low-Frequency Array (LOFAR). By achieving a staggering 20-fold improvement in angular resolution, astronomers have unveiled more than 4,000 ultra-sharp radio images capturing relativistic jets erupting from supermassive black holes, gravitational lenses, and galactic evolution in unprecedented detail.
+
+Next, our launch desk notes a rare quiet stretch in orbital launches, before transitioning directly into our live space weather diagnostic. We evaluate current planetary Kp levels hovering between 0 and 2.67, with quiet solar wind speeds clocking in at 319.5 km/s, northward interplanetary magnetic field (Bz) holding at 0.6 nT, and Dst settled between -17 and -24 nT. We explain why Earth&apos;s magnetosphere remains remarkably undisturbed, keeping aurora activity subdued to high latitudes at around 17% maximum probability.
+
+In our space events and fact check segments, we examine the notable close approach of asteroid 2026 YP. We dismantle common misconceptions, clarifying the fundamental physical distinction between orbital gravitational mechanics and space weather phenomena—confirming that an asteroid flyby cannot induce geomagnetic storms or trigger auroral displays.
+
+Finally, we review four timely articles from the Flarient blog covering the direct impacts of solar flares versus coronal mass ejections on modern electrical grids, commercial space weather forecasting services for enterprise risk management, the mechanics of the roughly 11-year solar cycle, and the frontiers of deep space beyond the heliopause.
+
+Explore interactive dashboards and live indices at https://flarient.com and find full show notes at https://flarient.com/podcast.</itunes:summary>
      </item>
   </channel>
 </rss>
